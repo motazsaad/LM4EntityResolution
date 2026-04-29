@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Results output (large, generated)
+model_results/
+results/
+
+# Environment
+.env
+*.env
+
+# IDE / OS
+.claude/
+.DS_Store
+*.swp
